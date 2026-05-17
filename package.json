@@ -1,0 +1,33 @@
+{
+  "name": "ai-visual-workbench",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:token": "APP_BASE_PATH=/token/ npm run build",
+    "preview": "vite preview",
+    "start": "node --env-file=.env ./node_modules/tsx/dist/cli.mjs server/start.ts",
+    "start:token": "APP_BASE_PATH=/token node --env-file=.env ./node_modules/tsx/dist/cli.mjs server/start.ts",
+    "e2e": "node scripts/e2e-smoke.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "connect": "^3.7.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sirv": "^3.0.2",
+    "tsx": "^4.22.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/connect": "^3.4.38",
+    "@types/node": "^22.10.7",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.3",
+    "vite": "^6.0.11"
+  }
+}

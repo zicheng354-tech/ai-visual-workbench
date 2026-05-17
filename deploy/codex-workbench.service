@@ -1,0 +1,15 @@
+[Unit]
+Description=CODEX IMAGE SOP Workbench (dabanzi.ai/token)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/ai-visual-workbench
+EnvironmentFile=/opt/ai-visual-workbench/.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/npx tsx server/start.ts
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
